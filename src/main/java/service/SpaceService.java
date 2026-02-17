@@ -20,4 +20,12 @@ public class SpaceService {
         }
         return result;
     }
+    //ex3
+    public void sortAstronautsByExperienceLevelNameAsc(List<Astronaut> astronauts) {
+        astronauts.sort((a, b) -> {
+            int cmpSkill = Integer.compare(b.getExperienceLevel(), a.getExperienceLevel()); // desc
+            if (cmpSkill != 0) return cmpSkill;
+            return a.getName().compareToIgnoreCase(b.getName()); // asc
+        });
+    }
 }

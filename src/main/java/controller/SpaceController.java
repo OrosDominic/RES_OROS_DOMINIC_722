@@ -42,4 +42,9 @@ public class SpaceController {
         return service.filterActiveBySpacecraft(astronauts, spacecraft);
     }
 
+    //ex3
+    public void sortAstronauts() {
+        service.sortAstronautsByExperienceLevelNameAsc(astronauts);
+    }
+
 }

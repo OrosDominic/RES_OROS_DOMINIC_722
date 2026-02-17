@@ -37,8 +37,13 @@ public class ConsoleUI {
             for (Astronaut a : filtered) {
                 System.out.println(a);
             }
-
+            //ex3
             System.out.println("----- Sorted astronauts -----");
+
+            controller.sortAstronauts();
+            for (Astronaut a : controller.getAstronauts()) {
+                System.out.println(a);
+            }
 
         } catch (Exception e) {
             System.out.println("Error: " + e.getMessage());
