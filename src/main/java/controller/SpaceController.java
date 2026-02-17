@@ -47,4 +47,8 @@ public class SpaceController {
         service.sortAstronautsByExperienceLevelNameAsc(astronauts);
     }
 
+    //ex4
+    public void writeSortedAstronautsToFile(String fileName) throws FileNotFoundException {
+        service.writeAstronautsToFile(astronauts, fileName);
+    }
 }

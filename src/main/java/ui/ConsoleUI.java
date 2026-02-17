@@ -45,6 +45,9 @@ public class ConsoleUI {
                 System.out.println(a);
             }
 
+            //ex4
+            controller.writeSortedAstronautsToFile("astronauts_sorted.txt");
+
         } catch (Exception e) {
             System.out.println("Error: " + e.getMessage());
             e.printStackTrace();

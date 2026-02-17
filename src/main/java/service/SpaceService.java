@@ -28,4 +28,13 @@ public class SpaceService {
             return a.getName().compareToIgnoreCase(b.getName()); // asc
         });
     }
+
+    //ex4
+    public void writeAstronautsToFile(List<Astronaut> astronauts, String fileName) throws FileNotFoundException {
+        PrintWriter w = new PrintWriter(fileName);
+        for (Astronaut a : astronauts) {
+            w.println(a);
+        }
+        w.close();
+    }
 }
