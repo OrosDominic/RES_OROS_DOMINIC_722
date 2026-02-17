@@ -28,6 +28,17 @@ public class ConsoleUI {
                 System.out.println(a);
             }
 
+            //ex2
+            Scanner sc = new Scanner(System.in);
+            System.out.print("Input spacecraft: ");
+            String spacecraft = sc.nextLine();
+
+            List<Astronaut> filtered = controller.getActiveAstronautsFromSpacecraft(spacecraft);
+            for (Astronaut a : filtered) {
+                System.out.println(a);
+            }
+
+            System.out.println("----- Sorted astronauts -----");
 
         } catch (Exception e) {
             System.out.println("Error: " + e.getMessage());

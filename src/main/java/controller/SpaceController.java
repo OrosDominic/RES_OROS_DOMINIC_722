@@ -29,19 +29,17 @@ public class SpaceController {
     }
 
     //ex1
-    public int getAstronautsCount() {
-        return astronauts.size();
-    }
-
+    public int getAstronautsCount() {return astronauts.size();}
     public int getEventsCount() {
         return events.size();
     }
+    public int getSuppliesCount() {return supplies.size();}
 
-    public int getSuppliesCount() {
-        return supplies.size();
+    public List<Astronaut> getAstronauts() {return astronauts;}
+
+    //ex2
+    public List<Astronaut> getActiveAstronautsFromSpacecraft(String spacecraft) {
+        return service.filterActiveBySpacecraft(astronauts, spacecraft);
     }
 
-    public List<Astronaut> getAstronauts() {
-        return astronauts;
-    }
 }
